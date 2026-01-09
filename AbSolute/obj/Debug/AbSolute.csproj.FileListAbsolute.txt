@@ -1,0 +1,168 @@
+E:\Victor\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\bin\Debug\AbSolute.exe.config
+E:\Victor\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\bin\Debug\AbSolute.exe
+E:\Victor\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\bin\Debug\AbSolute.pdb
+E:\Victor\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\obj\Debug\AbSolute.csprojAssemblyReference.cache
+E:\Victor\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\obj\Debug\AbSolute.FormAbSeq.resources
+E:\Victor\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\obj\Debug\AbSolute.Properties.Resources.resources
+E:\Victor\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.GenerateResource.cache
+E:\Victor\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.CoreCompileInputs.cache
+E:\Victor\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\obj\Debug\AbSolute.exe
+E:\Victor\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\obj\Debug\AbSolute.pdb
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe.config
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.pdb
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csprojAssemblyReference.cache
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.FormAbSolute.resources
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.Properties.Resources.resources
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.GenerateResource.cache
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.CoreCompileInputs.cache
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.exe
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.pdb
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe.config
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.pdb
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csprojAssemblyReference.cache
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.FormAbSolute.resources
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.Properties.Resources.resources
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.GenerateResource.cache
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.CoreCompileInputs.cache
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.exe
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.pdb
+C:\Test\AbSolute\AbSolute\bin\Debug\AbSolute.exe.config
+C:\Test\AbSolute\AbSolute\bin\Debug\AbSolute.exe
+C:\Test\AbSolute\AbSolute\bin\Debug\AbSolute.pdb
+C:\Test\AbSolute\AbSolute\obj\Debug\AbSolute.csprojAssemblyReference.cache
+C:\Test\AbSolute\AbSolute\obj\Debug\AbSolute.FormAbSolute.resources
+C:\Test\AbSolute\AbSolute\obj\Debug\AbSolute.Properties.Resources.resources
+C:\Test\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.GenerateResource.cache
+C:\Test\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.CoreCompileInputs.cache
+C:\Test\AbSolute\AbSolute\obj\Debug\AbSolute.exe
+C:\Test\AbSolute\AbSolute\obj\Debug\AbSolute.pdb
+C:\Test\AbSolute\AbSolute\obj\Debug\AbSolute.AlignSettings.resources
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.AlignSettings.resources
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.AlignSettings.resources
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\Interop.Shell32.dll
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.ResolveComReference.cache
+C:\AbSolute\AbSolute\bin\Debug\AbSolute.exe.config
+C:\AbSolute\AbSolute\bin\Debug\AbSolute.exe
+C:\AbSolute\AbSolute\bin\Debug\AbSolute.pdb
+C:\AbSolute\AbSolute\obj\Debug\AbSolute.csprojAssemblyReference.cache
+C:\AbSolute\AbSolute\obj\Debug\Interop.Shell32.dll
+C:\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.ResolveComReference.cache
+C:\AbSolute\AbSolute\obj\Debug\AbSolute.AlignSettings.resources
+C:\AbSolute\AbSolute\obj\Debug\AbSolute.FormAbSolute.resources
+C:\AbSolute\AbSolute\obj\Debug\AbSolute.Properties.Resources.resources
+C:\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.GenerateResource.cache
+C:\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.CoreCompileInputs.cache
+C:\AbSolute\AbSolute\obj\Debug\AbSolute.exe
+C:\AbSolute\AbSolute\obj\Debug\AbSolute.pdb
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\Interop.Shell32.dll
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.ResolveComReference.cache
+C:\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe.config
+C:\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe
+C:\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.pdb
+C:\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csprojAssemblyReference.cache
+C:\C-Sharp\AbSolute\AbSolute\obj\Debug\Interop.Shell32.dll
+C:\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.ResolveComReference.cache
+C:\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.AlignSettings.resources
+C:\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.FormAbSolute.resources
+C:\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.Properties.Resources.resources
+C:\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.GenerateResource.cache
+C:\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.CoreCompileInputs.cache
+C:\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.exe
+C:\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.pdb
+X:\Box Sync\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe.config
+X:\Box Sync\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe
+X:\Box Sync\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.pdb
+X:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csprojAssemblyReference.cache
+X:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\Interop.Shell32.dll
+X:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.ResolveComReference.cache
+X:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.AlignSettings.resources
+X:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.FormAbSolute.resources
+X:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.Properties.Resources.resources
+X:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.GenerateResource.cache
+X:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.CoreCompileInputs.cache
+X:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.exe
+X:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.pdb
+D:\Duke\Box Sync\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe.config
+D:\Duke\Box Sync\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe
+D:\Duke\Box Sync\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.pdb
+D:\Duke\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csprojAssemblyReference.cache
+D:\Duke\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\Interop.Shell32.dll
+D:\Duke\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.ResolveComReference.cache
+D:\Duke\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.AlignSettings.resources
+D:\Duke\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.FormAbSolute.resources
+D:\Duke\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.Properties.Resources.resources
+D:\Duke\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.GenerateResource.cache
+D:\Duke\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.CoreCompileInputs.cache
+D:\Duke\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.exe
+D:\Duke\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.pdb
+E:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe.config
+E:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe
+E:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.pdb
+E:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csprojAssemblyReference.cache
+E:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.AlignSettings.resources
+E:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.FormAbSolute.resources
+E:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.Properties.Resources.resources
+E:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.GenerateResource.cache
+E:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.CoreCompileInputs.cache
+E:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.exe
+E:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.pdb
+D:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe.config
+D:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe
+D:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.pdb
+D:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.AssemblyReference.cache
+D:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.SuggestedBindingRedirects.cache
+D:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.AlignSettings.resources
+D:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.FormAbSolute.resources
+D:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.Properties.Resources.resources
+D:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.GenerateResource.cache
+D:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.CoreCompileInputs.cache
+D:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.exe
+D:\Kelsoe\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.pdb
+Y:\Results\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe.config
+Y:\Results\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe
+Y:\Results\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.pdb
+Y:\Results\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.AssemblyReference.cache
+Y:\Results\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.AlignSettings.resources
+Y:\Results\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.FormAbSolute.resources
+Y:\Results\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.Properties.Resources.resources
+Y:\Results\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.GenerateResource.cache
+Y:\Results\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.CoreCompileInputs.cache
+Y:\Results\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.exe
+Y:\Results\6_Bioinformatics\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.pdb
+C:\Users\ss889\Box Sync\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe.config
+C:\Users\ss889\Box Sync\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe
+C:\Users\ss889\Box Sync\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.pdb
+C:\Users\ss889\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.AssemblyReference.cache
+C:\Users\ss889\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.SuggestedBindingRedirects.cache
+C:\Users\ss889\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.AlignSettings.resources
+C:\Users\ss889\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.FormAbSolute.resources
+C:\Users\ss889\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.Properties.Resources.resources
+C:\Users\ss889\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.GenerateResource.cache
+C:\Users\ss889\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.CoreCompileInputs.cache
+C:\Users\ss889\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.exe
+C:\Users\ss889\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.pdb
+C:\Users\ss889\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\bin\Debug\AbSolute.exe.config
+C:\Users\ss889\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\bin\Debug\AbSolute.exe
+C:\Users\ss889\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\bin\Debug\AbSolute.pdb
+C:\Users\ss889\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.AssemblyReference.cache
+C:\Users\ss889\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.SuggestedBindingRedirects.cache
+C:\Users\ss889\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\obj\Debug\AbSolute.AlignSettings.resources
+C:\Users\ss889\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\obj\Debug\AbSolute.FormAbSolute.resources
+C:\Users\ss889\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\obj\Debug\AbSolute.Properties.Resources.resources
+C:\Users\ss889\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.GenerateResource.cache
+C:\Users\ss889\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.CoreCompileInputs.cache
+C:\Users\ss889\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\obj\Debug\AbSolute.exe
+C:\Users\ss889\Box Sync\C-Sharp\_Backup\AbSolute\AbSolute\obj\Debug\AbSolute.pdb
+U:\Bioinfo\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe.config
+U:\Bioinfo\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.exe
+U:\Bioinfo\C-Sharp\AbSolute\AbSolute\bin\Debug\AbSolute.pdb
+U:\Bioinfo\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.AssemblyReference.cache
+U:\Bioinfo\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.AlignSettings.resources
+U:\Bioinfo\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.FormAbSolute.resources
+U:\Bioinfo\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.Properties.Resources.resources
+U:\Bioinfo\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.GenerateResource.cache
+U:\Bioinfo\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.csproj.CoreCompileInputs.cache
+U:\Bioinfo\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.exe
+U:\Bioinfo\C-Sharp\AbSolute\AbSolute\obj\Debug\AbSolute.pdb

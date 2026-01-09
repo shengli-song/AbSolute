@@ -1,0 +1,6 @@
+-i InputFile -o OutputFile --auto
+-i InputFile -o OutputFile
+150
+20
+
+

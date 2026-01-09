@@ -1,0 +1,10 @@
+U:\Box Sync\C-Sharp\AbSeq\AbSeq\bin\x64\Debug\AbSeq.exe.config
+U:\Box Sync\C-Sharp\AbSeq\AbSeq\bin\x64\Debug\AbSeq.exe
+U:\Box Sync\C-Sharp\AbSeq\AbSeq\bin\x64\Debug\AbSeq.pdb
+U:\Box Sync\C-Sharp\AbSeq\AbSeq\obj\x64\Debug\AbSeq.csprojAssemblyReference.cache
+U:\Box Sync\C-Sharp\AbSeq\AbSeq\obj\x64\Debug\AbSeq.FormAbSeq.resources
+U:\Box Sync\C-Sharp\AbSeq\AbSeq\obj\x64\Debug\AbSeq.Properties.Resources.resources
+U:\Box Sync\C-Sharp\AbSeq\AbSeq\obj\x64\Debug\AbSeq.csproj.GenerateResource.cache
+U:\Box Sync\C-Sharp\AbSeq\AbSeq\obj\x64\Debug\AbSeq.csproj.CoreCompileInputs.cache
+U:\Box Sync\C-Sharp\AbSeq\AbSeq\obj\x64\Debug\AbSeq.exe
+U:\Box Sync\C-Sharp\AbSeq\AbSeq\obj\x64\Debug\AbSeq.pdb

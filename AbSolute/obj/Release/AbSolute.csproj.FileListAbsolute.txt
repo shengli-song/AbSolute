@@ -1,0 +1,16 @@
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Release\AbSolute.csprojAssemblyReference.cache
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Release\Interop.Shell32.dll
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Release\AbSolute.csproj.ResolveComReference.cache
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\bin\Release\AbSolute.exe.config
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\bin\Release\AbSolute.exe
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\bin\Release\AbSolute.pdb
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Release\AbSolute.csprojAssemblyReference.cache
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Release\Interop.Shell32.dll
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Release\AbSolute.csproj.ResolveComReference.cache
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Release\AbSolute.AlignSettings.resources
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Release\AbSolute.FormAbSolute.resources
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Release\AbSolute.Properties.Resources.resources
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Release\AbSolute.csproj.GenerateResource.cache
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Release\AbSolute.csproj.CoreCompileInputs.cache
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Release\AbSolute.exe
+E:\Victor\Box Sync\C-Sharp\AbSolute\AbSolute\obj\Release\AbSolute.pdb

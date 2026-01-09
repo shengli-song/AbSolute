@@ -1,0 +1,26 @@
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\bin\x64\Debug\AbSolute.exe.config
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\bin\x64\Debug\AbSolute.exe
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\bin\x64\Debug\AbSolute.pdb
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\x64\Debug\AbSolute.csprojAssemblyReference.cache
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\x64\Debug\Interop.Shell32.dll
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\x64\Debug\AbSolute.csproj.ResolveComReference.cache
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\x64\Debug\AbSolute.AlignSettings.resources
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\x64\Debug\AbSolute.FormAbSolute.resources
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\x64\Debug\AbSolute.Properties.Resources.resources
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\x64\Debug\AbSolute.csproj.GenerateResource.cache
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\x64\Debug\AbSolute.csproj.CoreCompileInputs.cache
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\x64\Debug\AbSolute.exe
+U:\Box Sync\C-Sharp\AbSolute\AbSolute\obj\x64\Debug\AbSolute.pdb
+C:\AbSolute\AbSolute\bin\x64\Debug\AbSolute.exe.config
+C:\AbSolute\AbSolute\bin\x64\Debug\AbSolute.exe
+C:\AbSolute\AbSolute\bin\x64\Debug\AbSolute.pdb
+C:\AbSolute\AbSolute\obj\x64\Debug\AbSolute.csprojAssemblyReference.cache
+C:\AbSolute\AbSolute\obj\x64\Debug\Interop.Shell32.dll
+C:\AbSolute\AbSolute\obj\x64\Debug\AbSolute.csproj.ResolveComReference.cache
+C:\AbSolute\AbSolute\obj\x64\Debug\AbSolute.AlignSettings.resources
+C:\AbSolute\AbSolute\obj\x64\Debug\AbSolute.FormAbSolute.resources
+C:\AbSolute\AbSolute\obj\x64\Debug\AbSolute.Properties.Resources.resources
+C:\AbSolute\AbSolute\obj\x64\Debug\AbSolute.csproj.GenerateResource.cache
+C:\AbSolute\AbSolute\obj\x64\Debug\AbSolute.csproj.CoreCompileInputs.cache
+C:\AbSolute\AbSolute\obj\x64\Debug\AbSolute.exe
+C:\AbSolute\AbSolute\obj\x64\Debug\AbSolute.pdb

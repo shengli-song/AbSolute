@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.27703.2026
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AbSolute", "AbSolute\AbSolute.csproj", "{B4467D25-FEEC-4DFC-BC4D-957CEEF465CA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B4467D25-FEEC-4DFC-BC4D-957CEEF465CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4467D25-FEEC-4DFC-BC4D-957CEEF465CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4467D25-FEEC-4DFC-BC4D-957CEEF465CA}.Debug|x64.ActiveCfg = Debug|x64
+		{B4467D25-FEEC-4DFC-BC4D-957CEEF465CA}.Debug|x64.Build.0 = Debug|x64
+		{B4467D25-FEEC-4DFC-BC4D-957CEEF465CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4467D25-FEEC-4DFC-BC4D-957CEEF465CA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B4467D25-FEEC-4DFC-BC4D-957CEEF465CA}.Release|x64.ActiveCfg = Release|x64
+		{B4467D25-FEEC-4DFC-BC4D-957CEEF465CA}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3657AE35-AC48-4CDC-B710-14BB65C80CA7}
+	EndGlobalSection
+EndGlobal
